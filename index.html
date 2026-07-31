@@ -63,11 +63,12 @@ font-weight: bold
 <body>
    <header> <h1>Fala guys, vou fazer um blog sobre Jujutsu Shenanigans.</h1> 
    <p>Shenanigans, é um jogo de luta no roblox, e aqui vou te ensinar a usar todos(ou quase) os personagens.</p></header>
+<main>
+<article>
 
-   <main>
-   <img src="endaldiagrummit.webp" alt="bonequinho do roblox">
-    <div>
-
+    <img src="endaldiagrummit.webp" alt="bonequinho do roblox">
+<div>
+           
 
 
 
@@ -88,15 +89,45 @@ font-weight: bold
 
 
 <button>👍 <span>0</span>​</button>
-
+<button>👎 <span>0</span>​</button>
 
 </div>
 
+
+<img src="endaldiagrummit.webp" alt="bonequinho do roblox">
+<div>
+           
+
+
+
+
+
+    <h2>Yuji Itadori/vessel</h2>
+   <p class="artigo-autor">Por: Hyago </p>
+   <p>Itadori é na minha opinião um personagem meio difícil de se usar pois tem mecanicas como feint, e variantes, é recomendável aprender em servers privados antes de ir para um server público,
+    Assim que se sentir pronto teste suas habilidades em um server público, foque em pessoas como você, que ainda está começando, e quanto melhor você ficar parta para alvos mais dificeis.</p>
+    O principal quando se joga de Itadori é a movimentação, com uma boa movimentação e uso da evasiva e feint nos momentos certos, e se possivel uma "black flash chain" (varios black flashes nas costas do oponente, requer nível avançado de side-dashing.)
+   e com o tempo você deve ser capaz de derrotar oponentes cada vez melhores, e evoluir mais com o tempo, quando achar que está em um bom nível, jogue ranked pois você poderá aprender melhor os estilos de outros jogadores.</p>
+   
+
+
+<h2>Yuki/Star Rage</h2>
+<p>A yuki é um personagem em que a ult é apenas um ataque, porém é um golpe hitkill(derrota o adversario instantaneamente) é um ataque em area, ou seja, pode acertar mais de uma pessoa, porém para ser ativado o usuario precisa ser derrotado, ativar a ult(G) e segurar o botão do especial(R).</p>
+<p>seu moveset base consistem em 2 ataques de longa distância e 2 de curta distância, todos com variantes</p>
+
+
+<button>👍 <span>0</span>​</button>
+<button>👎 <span>0</span>​</button>
+
+</div>
+</article>
 </main>
 
 </body>
-<script>//
-const botao = document.querySelector("button");//variavel para acessar o botão.
+<script>
+const botoes = document.querySelectorAll("button");//variavel para acessar o botão.
+
+botoes .forEach(function(botao){
 botao.addEventListener ("click", botaoClicado);//quando acontecer um clique, será executada uma função chamada botaoClicado.
 
 function botaoClicado() { //cria uma função chamada botaoClicado.
@@ -104,7 +135,7 @@ console.log("fui clicado");//exibe uma mensagem no console.
 let texto = botao.querySelector("span");//seleciona o elemento "span" que esta dentro do botão e o guarda na variavel texto.
 texto.textContent++;// soma 1 ao valor atual. Assim, o contador aumenta a cada clique.
 }
-
+})
 
   
 </script>
